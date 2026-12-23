@@ -1,0 +1,281 @@
+/* general style */
+*{
+    box-sizing:border-box;
+}
+body{
+    background-color: rgb(218, 236, 253);
+}
+/* 
+h1,h2,h3,h4,p{
+    margin:0;
+} */
+.container{
+    width: 90%;
+    margin:auto;
+
+}
+.part{
+    color:#18477B;
+}
+
+.text-align{
+    text-align: center;
+}
+.clear-fix{
+    clear:both;
+}
+
+.section-one{
+    width:80%;
+    border-radius:10px;
+    margin-inline:auto;
+    background-color:#18477B;
+
+    /*space in section*/
+    padding-top: 20px;
+    padding-bottom: 30px;
+    
+    color: aliceblue;   
+}
+
+.section-one h1{
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+.section-one p{
+    margin:0;
+    margin-bottom: 20px;
+    color:  aliceblue; 
+    
+}
+
+.section-one .btn{
+    background-color: rgba(241, 240, 240, 0.5);
+    padding:5px 10px;
+    border-radius: 10px;
+    border-color:#e7eaed9c; 
+    
+}
+
+
+
+/*****section 2*/
+.about-me{
+    width:80%;
+    border-radius:10px;
+    margin-inline:auto;
+    background-color: rgb(255, 255, 255);
+    margin-top: 20px;
+
+    /*space in section*/
+    padding-top: 20px;
+    padding-bottom: 30px;
+
+}
+.about-me .container h2{
+    margin:0;
+    color:#18477B;
+}
+
+.about-me .container img{
+    width:17%;
+    border-radius: 50%;
+    float: left;
+
+}
+
+
+.about-me .container .text-link {
+    margin-left: 12px;
+    float: left;
+    /*******/
+    width: 80%;
+    
+    /* background-color: rgb(3, 28, 28); */
+}
+
+.about-me .container .text-link p{
+    margin:10px 0px;
+    color: #021224;
+}
+
+/* .about-me .container .text-link .part{
+    color:#18477B;
+} */
+
+.about-me .container .text-link button{
+    background-color:#18477B;
+    color: aliceblue;
+    padding:8px 10px;
+    border: none;
+    border-radius:5px;
+    cursor: pointer;
+
+}
+
+/*section3*/
+.skills{
+    width:80%;
+    border-radius:10px;
+    margin-inline:auto;
+    background-color: rgb(255, 255, 255);
+    margin-top: 20px;
+
+    /*space in section*/
+    padding-top: 20px;
+    padding-bottom: 30px;
+
+}
+
+.skills .container h2{
+    margin:0;
+    color:#18477B;
+}
+.skills .container p{
+    margin:0;
+    margin-bottom: 8px;
+}
+
+.skills .container .tochnology-box{
+    width: 23%;
+    float: left;
+    padding:12px 10px;
+    margin-right: 8px;
+    background-color: rgb(234, 240, 245);
+    border-radius: 10px;
+}
+
+.skills .container .tochnology-box h3{
+    margin: 0;
+    margin-bottom: 3px;
+    color:#18477B;
+}
+
+.skills .container .tochnology-box p{
+    margin: 0;
+    color:#47505a;
+}
+
+
+hr{
+    border: none;
+    height: 0.8px;
+    background-color: #d5d5d5;
+}
+
+
+.skills{
+    width:80%;
+    border-radius:10px;
+    margin-inline:auto;
+    background-color: rgb(255, 255, 255);
+    margin-top: 20px;
+
+    /*space in section*/
+    padding-top: 20px;
+    padding-bottom: 30px;
+
+} 
+/*secction 4*/
+.experience{
+    width:80%;
+    border-radius:10px;
+    margin-inline:auto;
+    background-color: rgb(255, 255, 255);
+    margin-top: 20px;
+
+    /*space in section*/
+    padding-top: 20px;
+    padding-bottom: 30px;
+
+}
+
+.experience h2{
+    margin:0;
+    color:#18477B;
+
+}
+
+.experience .container .card{
+    margin: auto;
+    margin-bottom: 10px;
+    padding:10px 15px;
+    border-radius: 15px;
+    border-left-color: #18477B;
+    background-color: rgb(245, 249, 253);
+}
+.experience .container .img-data{
+    padding: 5;
+}
+.experience .container img{
+    width:70px;
+    float:left;
+    border-radius: 50%;
+}
+.experience .container .experience-data h4,p{
+    margin: 0;
+    margin-bottom: 4px;
+    color: #021224;
+}
+
+.experience .container .experience-data{
+    margin-left: 10px;
+    width:70%;
+    float:left;
+    margin-bottom: 10px;
+}
+
+
+/*section 5*/
+.contact{
+    width:80%;
+    border-radius:10px;
+    margin-inline:auto;
+    background-color:#18477B;
+    color: aliceblue;  
+    margin-top: 20px;
+
+    /*space in section*/
+    padding-top: 15px;
+    padding-bottom: 20px;
+ 
+}
+.contact .container p{
+    color:aliceblue; 
+}
+
+.contact .container h2{
+    margin:0;
+}
+.contact .container button{
+    margin-top:5px;
+    margin-right:5px;
+    padding:5px 10px;
+    background-color: rgba(241, 240, 240, 0.5);
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+
+    
+}
+
+
+/* section 6 */
+.footer{
+    width:80%;
+    margin:auto;
+    border-radius:10px;
+    text-align: center;
+    padding:20px 0;
+    background-color: #18477B;
+    margin-top: 20px;
+    
+}
+.footer p{
+    color: aliceblue;  
+
+}
+.footer .parttwo{
+    color:#72aaea;
+}
